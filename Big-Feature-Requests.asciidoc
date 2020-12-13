@@ -6,3 +6,5 @@ I'll flesh out more on why you want this, vs the forward-mode we implement. Here
 
 * https://folk.ntnu.no/haugwarb/Programming/Haskell/haskell_automatic_differentiation_II.pdf["Adjoint Codes in Functional Framework"] by Jerzy Karczmarczuk
 * https://www.semanticscholar.org/paper/Functional-differentiation-of-computer-programs-Karczmarczuk/4edfd071cf5012aaa69449c9fe76646955a8d185?p2df[Functional differentiation of computer programs], by Jerzy Karczmarczuk
+* Slides from https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Lightning Talk: Sophia Gold on An Intellectual History of Automatic Differentiation] at the https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Papers we Love Meetup] 
+by https://github.com/Sophia-Gold[Sophia Gold]
