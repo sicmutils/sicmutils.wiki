@@ -1,7 +1,8 @@
 :toc:
 :toc-placement!:
+:uri-scmutils: https://groups.csail.mit.edu/mac/users/gjs/6946/installation.html
 
-This page hosts an evolving description of functions and functionality that live in the original [scmutils](https://groups.csail.mit.edu/mac/users/gjs/6946/installation.html) Scheme computer algebra system, and haven't yet been ported to SICMUtils.
+This page hosts an evolving description of functions and functionality that live in the original {uri-scmutils}[scmutils] Scheme computer algebra system, and haven't yet been ported to SICMUtils.
 
 A copy of the code from 2015 is hosted in [this Github repository](https://github.com/Tipoca/scmutils/tree/master/src).
 
