@@ -7,4 +7,22 @@ I'll flesh out more on why you want this, vs the forward-mode we implement. Here
 * https://folk.ntnu.no/haugwarb/Programming/Haskell/haskell_automatic_differentiation_II.pdf["Adjoint Codes in Functional Framework"] by Jerzy Karczmarczuk
 * https://www.semanticscholar.org/paper/Functional-differentiation-of-computer-programs-Karczmarczuk/4edfd071cf5012aaa69449c9fe76646955a8d185?p2df[Functional differentiation of computer programs], by Jerzy Karczmarczuk
 * https://speakerdeck.com/paperswelove/sophia-gold-on-an-intellectual-history-of-automatic-differentiation[Slides] from https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Lightning Talk: Sophia Gold on An Intellectual History of Automatic Differentiation] at the https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Papers we Love Meetup] 
-by https://github.com/Sophia-Gold[Sophia Gold]
+by https://github.com/Sophia-Gold[Sophia Gold]. The meetup page is gold, and has a ton of links on the history of this work.
+
+== Fast Matrix Math via Neanderthal, core.matrix
+
+https://github.com/uncomplicate/neanderthal[Neanderthal] is a ripping-fast matrix library for Clojure. Extending the SICMUtils generic operations to
+
+* the Neanderthal matrix and vector types
+* the https://github.com/mikera/core.matrix[core.matrix] more-general interfaces (this would get many matrix libraries in one fell swoop!)
+
+would be a brilliant contribution. This would let a user:
+
+* prototype a computation using symbolic expressions and matrices
+* "compile" the simplified matrix operation down to run smoking fast on GPU, TPU or a local CPU.
+
+We'd get the ability to do in-browser visualizations, and then use the exact same code to go roaring fast locally or on a cloud machine.
+
+See https://github.com/littleredcomputer/sicmutils/blob/master/src/sicmutils/matrix.cljc[matrix.cljc] for our very basic matrix implementation in SICMUtils.
+
+The path forward here would be to extend generic support, not to wrap the libraries completely.
