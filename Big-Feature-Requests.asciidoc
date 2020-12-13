@@ -40,3 +40,9 @@ https://github.com/cnuernber/dtype-next[dtype-next] is the dataframe library beh
 * https://github.com/cnuernber/libpython-clj[libpython-clj]
 
 libraries. These allow zero-copy data sharing with Python and Clojure. If we can get these supported, we can drive state-of-the-art ML work from sicmutils.
+
+== Quantum Computing Simulator
+
+We have most of the components we need to build this. I don't have references now, but if you're intrigued, get in touch!
+
+== Physics Engine for popular JS rendering libraries
