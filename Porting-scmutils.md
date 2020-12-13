@@ -6,7 +6,7 @@ A copy of the code from 2015 is hosted in [this Github repository](https://githu
 
 ## Kernel
 
-The ["kernel"](https://github.com/Tipoca/scmutils/tree/master/src/kernel) folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
+The [`kernel`](https://github.com/Tipoca/scmutils/tree/master/src/kernel) folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
 
 ### Abstract Types
 
@@ -26,7 +26,7 @@ There are a few types that we've ported almost completely, but via a breadth-fir
 
 - [ ] The [`units`](https://github.com/Tipoca/scmutils/tree/master/src/units) folder hosts a bunch of physical constants, plus arithmetic on units and the ability to work with numbers and expressions that have units attached.
 
-#181 package isn't in kernel, but referenced here and worth a scan (see #181 for an effort here)
+[#181](https://github.com/littleredcomputer/sicmutils/issues/181) follows our progress on porting this over.
 
 
 ## Numerics
