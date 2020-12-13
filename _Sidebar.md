@@ -6,5 +6,5 @@
 * [Cljdoc API Documentation](https://cljdoc.org/d/net.littleredcomputer/sicmutils/CURRENT)
 
 # Welcome!
-[[How to Contribute]]
-[[What's Missing from scmutils]]
+* [[How to Contribute]]
+* [[What's Missing from scmutils]]
