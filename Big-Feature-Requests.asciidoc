@@ -1,4 +1,9 @@
+:toc:
+:toc-placement!:
+
 This page hosts a list of projects that would be totally thrilling and possible to host in SICMUtils.
+
+toc::[]
 
 == Reverse-Mode Automatic Differentiation
 
