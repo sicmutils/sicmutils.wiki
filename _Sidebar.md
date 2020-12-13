@@ -7,4 +7,5 @@
 
 # Getting Involved
 * [[How to Contribute]]
+* [[Scicloj Study Groups and Projects]]
 * [[What's Missing from scmutils]]
