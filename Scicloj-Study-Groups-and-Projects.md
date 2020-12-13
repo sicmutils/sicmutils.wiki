@@ -8,4 +8,4 @@ We'll be filling out this page with more information on projects and collaborati
 
 ## Meetup Recordings
 
-- [SICMUtils #1: geometry, symbolic math, and physics in Clojure(script)](https://clojureverse.org/t/scicloj-meeting-sicmutils-1-geometry-symbolic-math-and-physics-in-clojure-script/6840) ([video recording here](https://www.youtube.com/watch?v=GyUSh0AAloA&feature=youtu.be))
+- [SICMUtils #1: geometry, symbolic math, and physics in Clojure(script)](https://www.youtube.com/watch?v=GyUSh0AAloA&feature=youtu.be) with Sam Ritchie and Colin Smith, moderated by Jordan Miller ([talk announcement here](https://clojureverse.org/t/scicloj-meeting-sicmutils-1-geometry-symbolic-math-and-physics-in-clojure-script/6840))
