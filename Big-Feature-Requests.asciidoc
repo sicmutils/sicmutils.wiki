@@ -34,4 +34,9 @@ The path forward here would be to extend generic support, not to wrap the librar
 
 == dtype-next support
 
-https://github.com/cnuernber/dtype-next[dtype-next] is the dataframe library that allows 
+https://github.com/cnuernber/dtype-next[dtype-next] is the dataframe library behind Clojure's fantastic
+
+* https://github.com/cnuernber/libjulia-clj[libjulia-clj]
+* https://github.com/cnuernber/libpython-clj[libpython-clj]
+
+libraries. These allow zero-copy data sharing with Python and Clojure. If we can get these supported, we can drive state-of-the-art ML work from sicmutils.
