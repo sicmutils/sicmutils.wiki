@@ -1,0 +1,10 @@
+# Getting Help
+* [[Frequently Asked Questions]]
+* [#sicmutils on Clojurians Zulip](https://clojurians.zulipchat.com/#narrow/stream/267174-sicmutils)
+* [#sicmutils on Clojurians Slack](https://clojurians.slack.com/archives/C01ECA9AA74)
+* [File an issue](https://github.com/net.littleredcomputer/sicmutils/issues)
+* [Cljdoc API Documentation](https://cljdoc.org/d/net.littleredcomputer/sicmutils/CURRENT)
+
+# Welcome!
+[[How to Contribute]]
+[[What's Missing from scmutils]]
