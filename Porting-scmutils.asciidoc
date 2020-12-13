@@ -8,7 +8,7 @@ A copy of the code from 2015 is hosted in [this Github repository](https://githu
 
 **If you would like to work on any of these, we would be thrilled!** Don't hesitate to grab and port any of the implementations below, or scour the [`scmutils` source code](https://github.com/Tipoca/scmutils/tree/master/src) and add more items to this list.
 
-:toc:[]
+:toc:
 
 == Kernel
 
