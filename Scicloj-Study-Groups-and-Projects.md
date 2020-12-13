@@ -12,7 +12,7 @@ We'll be filling out this page with more information on projects and collaborati
 
 ## Projects, Proposals
 
-> Daniel, I propose you make a list of your top ideas / stuff that's come up in the community here, and we can get folks to 
+> Daniel, I propose you make a list of your top ideas / stuff that's come up in the community here, and we can get folks to sponsor, claim, organize here. what do you think?
 
 ## Idea Sources
 
