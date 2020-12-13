@@ -9,4 +9,4 @@
 * [[How to Contribute]]
 * [[Scicloj Study Groups and Projects]]
 * [[Porting scmutils]]
-* [[New Features]]
+* [[Owning a new Feature]]
