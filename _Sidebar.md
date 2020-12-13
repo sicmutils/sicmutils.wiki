@@ -7,6 +7,7 @@
 
 # Getting Involved
 * [[How to Contribute]]
+  * [[Big Feature Requests]]
   * [[Scicloj Study Groups and Projects]]
   * [[Porting scmutils]]
   * [[Owning a new Feature]]
