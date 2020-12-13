@@ -31,3 +31,7 @@ We'd get the ability to do in-browser visualizations, and then use the exact sam
 See https://github.com/littleredcomputer/sicmutils/blob/master/src/sicmutils/matrix.cljc[matrix.cljc] for our very basic matrix implementation in SICMUtils.
 
 The path forward here would be to extend generic support, not to wrap the libraries completely.
+
+== dtype-next support
+
+https://github.com/cnuernber/dtype-next[dtype-next] is the dataframe library that allows 
