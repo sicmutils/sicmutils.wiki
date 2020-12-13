@@ -5,6 +5,6 @@
 * [File an issue](https://github.com/net.littleredcomputer/sicmutils/issues)
 * [Cljdoc API Documentation](https://cljdoc.org/d/net.littleredcomputer/sicmutils/CURRENT)
 
-# Welcome!
+# Getting Involved
 * [[How to Contribute]]
 * [[What's Missing from scmutils]]
