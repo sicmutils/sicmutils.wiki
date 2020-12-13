@@ -10,3 +10,6 @@
   * [[Scicloj Study Groups and Projects]]
   * [[Porting scmutils]]
   * [[Owning a new Feature]]
+
+# The SICMUtils Project
+* [[Library Design]]
