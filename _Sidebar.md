@@ -8,5 +8,5 @@
 # Getting Involved
 * [[How to Contribute]]
   * [[Scicloj Study Groups and Projects]]
-* [[Porting scmutils]]
-* [[Owning a new Feature]]
+  * [[Porting scmutils]]
+  * [[Owning a new Feature]]
