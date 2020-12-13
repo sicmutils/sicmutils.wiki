@@ -1,14 +1,15 @@
 :toc:
 :toc-placement!:
 :uri-scmutils: https://groups.csail.mit.edu/mac/users/gjs/6946/installation.html
+:uri-scmutils-code: https://github.com/Tipoca/scmutils/tree/master/src
 
 This page hosts an evolving description of functions and functionality that live in the original {uri-scmutils}[scmutils] Scheme computer algebra system, and haven't yet been ported to SICMUtils.
 
-A copy of the code from 2015 is hosted in [this Github repository](https://github.com/Tipoca/scmutils/tree/master/src).
+A copy of the code from 2015 is hosted in {uri-scmutils-code}[this Github repository].
 
 TIP: We should probably host a copy here! When we do that, we'll remove this note.
 
-**If you would like to work on any of these, we would be thrilled!** Don't hesitate to grab and port any of the implementations below, or scour the [`scmutils` source code](https://github.com/Tipoca/scmutils/tree/master/src) and add more items to this list.
+**If you would like to work on any of these, we would be thrilled!** Don't hesitate to grab and port any of the implementations below, or scour the {uri-scmutils-code}[`scmutils` source code] and add more items to this list.
 
 toc::[]
 
@@ -16,99 +17,103 @@ toc::[]
 
 The [`kernel`](https://github.com/Tipoca/scmutils/tree/master/src/kernel) folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
 
-### Abstract Types
+=== Abstract Types
 
-- [ ] `abstract-matrix`
-- [ ] `abstract-up`, `abstract-down`
+* `abstract-matrix`
+* `abstract-up`, `abstract-down`
 
-### Partially ported types
+=== Partially ported types
 
 There are a few types that we've ported almost completely, but via a breadth-first approach. Everything required to get the SICM textbooks working is here, but there is quite a bit more. The following files need a scan:
 
-- [ ] do an accounting of `matrices.scm` and `structs.scm`, see what's missing
-- [ ] `modarith.scm`, check for completeness
-- [ ] `operator.scm`, check for completeness
-- [ ] `structs.scm`, check for tests we may want to steal
+* do an accounting of `matrices.scm` and `structs.scm`, see what's missing
+* `modarith.scm`, check for completeness
+* `operator.scm`, check for completeness
+* `structs.scm`, check for tests we may want to steal
 
-### SI Units
+=== SI Units
 
-- [ ] The [`units`](https://github.com/Tipoca/scmutils/tree/master/src/units) folder hosts a bunch of physical constants, plus arithmetic on units and the ability to work with numbers and expressions that have units attached.
+The https://github.com/Tipoca/scmutils/tree/master/src/units[`units`] folder hosts a bunch of physical constants, plus arithmetic on units and the ability to work with numbers and expressions that have units attached.
 
-[#181](https://github.com/littleredcomputer/sicmutils/issues/181) follows our progress on porting this over.
+https://github.com/littleredcomputer/sicmutils/issues/181[#181] follows our progress on porting this over.
 
-### Missing Types
+=== Missing Types
 
-- [ ] I _think_ that there are a couple of missing forms of polynomials; flat vs canonical form, but I'm not sure.
-- [ ] Double-double, ie, quadruple-precision arithmetic implemented in `quad-flo.scm`
-- [ ] Quaternion implementation! This lives in `quaternion.scm`
+* I _think_ that there are a couple of missing forms of polynomials; flat vs canonical form, but I'm not sure.
+* Double-double, ie, quadruple-precision arithmetic implemented in `quad-flo.scm`
+* Quaternion implementation! This lives in `quaternion.scm`
 
-### Known Real?
+=== Known Real?
 
 `known-real?` is a predicate in `numbers.scm` - this is a system for registering symbols as "real". The symbolic environment (from `numsymb.scm`) uses this information in the call to `g/conjugate` for symbols and just mirrors the term back out. We could of course do this in the other complex calls.
 
-  - [ ] we could ALSO take this unused idea from `express.scm`:
+We could ALSO take this unused idea from `express.scm`:
 
-```scheme
+[source, scheme]
+----
 (define (make-real-literal expression)
   (let ((e (make-numerical-literal expression)))
     (add-property! e 'real #t)
     e))
-```
+----
+
 and use the metadata field that's now in `Literal`. BUT thinking now, we can actually just attach metadata to symbols themselves and have them respond directly also to `known-real?`.
 
 UPDATE: symbolic expressions and symbols now both respond to `with-meta`. All we need here is:
 
-- implement the `known-real?` function
-- add functions that will allow us to add arbitrary tags to expressions, and decide on a convention here for `:real? true` and metadata like this.
+* implement the `known-real?` function
+* add functions that will allow us to add arbitrary tags to expressions, and decide on a convention here for `:real? true` and metadata like this.
 
-### numsymb.scm - Literal Numbers and Symbolic Expressions
+=== numsymb.scm - Literal Numbers and Symbolic Expressions
 
 This namespace is mostly ported. `numsymb.scm` contains implementations of all generic methods supported by scmutils, extended to symbolic expressions.
 
 The following pieces are missing:
 
-- [ ] derivative implementation for symbols, investigate
-- [ ] TODO improve the sqrt implementation, there are a few cases we don't catch right now, compare to numsymb.scm
-- [ ] There are multi-arity versions of most of the functions in here. I don't THINK that you can access these via the generic dispatch system; they must come into play in the polynomial simplifier.
-- [ ] Implement / evaluate the versions of functions from `numsymb.scm` that perform constructor simplifications.
+* derivative implementation for symbols, investigate
+* improve the `sqrt` implementation, there are a few cases we don't catch right now, compare to numsymb.scm
+* There are multi-arity versions of most of the functions in here. I don't THINK that you can access these via the generic dispatch system; they must come into play in the polynomial simplifier.
+* Implement / evaluate the versions of functions from `numsymb.scm` that perform constructor simplifications.
 
 (in fact, I think they build this "symbolic environment" that's used to evaluate expressions inside `an:zero?` for abstract number. And these are commented out! So they may not be used at all for now.)
 
 From GJS:
 
-```
+----
 ;;; Conservative tests...  These tests will return TRUE only if the
 ;;; default simplifier can prove that the answer is TRUE.  This is a
 ;;; bad idea to make generic, because it puts a simplification burden
 ;;; on lots of parts of the system. -- GJS
-```
+----
 
 BUT, lots more operations do get logged into this symbolic environment. This is equivalent to registering all of these into `symbolic-operator-table` in `numsymb.cljc`.
 
-- [ ] dynamic toggle for `heuristic-sin-cos-simplify` to prevent this
-- [ ] Versions of `+`, `-`, `*`, `/` with constructor simplifications available
-- [ ] `heuristic.scm` contains code for "heuristic" rounding of values. You can activate this in numsymb.scm by setting `heuristic-number-canonicalizer`, disabled by default. "Some processes, such as finding the roots of a polynomial, can benefit by heuristic rounding of results (to a nearby rational)"
-- [ ] `numerical-expression-canonicalizer` would enable some simplifications - this lives in `general/canonicalizer.scm`.
+* dynamic toggle for `heuristic-sin-cos-simplify` to prevent this
+* Versions of `+`, `-`, `*`, `/` with constructor simplifications available
+* `heuristic.scm` contains code for "heuristic" rounding of values. You can activate this in numsymb.scm by setting `heuristic-number-canonicalizer`, disabled by default. "Some processes, such as finding the roots of a polynomial, can benefit by heuristic rounding of results (to a nearby rational)"
+* `numerical-expression-canonicalizer` would enable some simplifications - this lives in `general/canonicalizer.scm`.
 
-### `numeric.scm`, Numerical Utility Odds and Ends
+=== `numeric.scm`, Numerical Utility Odds and Ends
 
 We have a few constants that live here:
 
-- [ ] `:euler`, `:phi`
+* `:euler`, `:phi`
 
 There are some functions that figure out `ulp`; this is the preferred way of comparing floats for the [same](https://github.com/microsoft/same-ish) library we use for approximate comparison. I don't grok this yet! But here are the functions:
 
-- [ ] `ulp`, `ulpr` lives there too.
+* `ulp`, `ulpr` lives there too.
 
-```scheme
+[source, scheme]
+----
 (define (ulp x)
  (let ((x (abs (exact->inexact x))))
    (- (* x (+ 1 *machine-epsilon*)) x)))
-```
+----
 
-- [ ] more functions like `v/principal-value`:
+more functions like `v/principal-value`:
 
-```scheme
+[source, scheme]
+----
 (define (principal-value-minus-pi-to-pi x)
   (if (or (<= x :-pi) (> x :+pi))
       (let ((y (- x (* :+2pi (floor (/ x :+2pi))))))
@@ -127,16 +132,17 @@ There are some functions that figure out `ulp`; this is the preferred way of com
     (if (< t (/ period 2.))
         t
         (- t period))))
-```
+----
 
-- [ ] lots of tests to port for kahan summation in numeric.scm
-- [ ] "euclid's algorithm for exact complex numbers":
+* lots of tests to port for kahan summation in numeric.scm
+* "euclid's algorithm for exact complex numbers":
 
-#### Complex GCD
+==== Complex GCD
 
 This lives in `numerics.scm`, I believe:
 
-```scheme
+[source, scheme]
+----
 ;;; Euclid's algorithm for Exact Complex Numbers
 ;;;   suggested by William Throwe, to allow simplification
 ;;;   of rational functions with complex coefficients.
@@ -151,11 +157,12 @@ This lives in `numerics.scm`, I believe:
         (else
          (let ((q (round-complex (/ a b))))
            (gcd-complex b (- a (* q b)))))))
-```
+----
 
-#### better Quadratic roots from hamming without roundoff error
+==== better Quadratic roots from hamming without roundoff error
 
-```scheme
+[source, scheme]
+----
 ;;; From Hamming, gives roots of quadratic without bad roundoff.
 ;;; a*x^2 + b*x + c = 0
 
@@ -187,11 +194,12 @@ This lives in `numerics.scm`, I believe:
                         (default-object? complex-roots))
                     (two-roots r1 r2)
                     (complex-roots r1 r2))))))))
-```
+----
 
-#### cubic solutions from Numerical Recipes
+==== cubic solutions from Numerical Recipes
 
-```scheme
+[source, scheme]
+----
 ;;; From Numerical Recipes... for real coefficients
 ;;; x^3 + a*x^2 + b*x + c = 0
 
@@ -211,11 +219,12 @@ This lives in `numerics.scm`, I believe:
           (cont (+ u v)
                 (+ (* -1/2 u) v (* +i w))
                 (+ (* -1/2 u) v (* -i w))))))))
-```
+----
 
-#### Stirling Numbers from numeric.scm
+==== Stirling Numbers from numeric.scm
 
-```scheme
+[source, scheme]
+----
 (define (binomial-coefficient n m)
   (assert (and (exact-integer? n) (exact-integer? m) (<= 0 m n)))
   (let ((d (- n m)))
@@ -281,27 +290,27 @@ This lives in `numerics.scm`, I believe:
 
 #|
 (stirling-second-kind 5 3)
-```
+----
 
-## Literal Function Descriptor Language
+== Literal Function Descriptor Language
 
 We support _some_ of the possible literal function types; these are type signatures like `(-> (UP Real Real) Real)`. But [`litfun.scm`](https://github.com/Tipoca/scmutils/blob/master/src/kernel/litfun.scm) has support for a richer language.
 
-- [ ] study `litfun.scm` and port the full scope of function descriptor language, including lots of helper functions like `Lagrangian`. There are also many examples here that would make great tests. This can live in `sicmutils.abstract.function.cljc`
-- [ ] there is also a "typed function" we don't have that would be interesting to study.
+* study `litfun.scm` and port the full scope of function descriptor language, including lots of helper functions like `Lagrangian`. There are also many examples here that would make great tests. This can live in `sicmutils.abstract.function.cljc`
+* there is also a "typed function" we don't have that would be interesting to study.
 
-## Numerics
+== Numerics
 
-### ODE Initial Value Solvers
+=== ODE Initial Value Solvers
 
 scmutils supports the following ODE solvers:
 
-- [ ] Bulirsch-Stoer
-- [ ] "quality controlled" runge kutta 4: https://people.cs.clemson.edu/~dhouse/courses/817/papers/adaptive-h-c16-2.pdf
-- [ ] quality-controlled Trapezoidal
-- [ ] quality-controlled "euler" (qcceuler?)
-- [ ] Explicit Gear
+* Bulirsch-Stoer
+* "quality controlled" runge kutta 4: https://people.cs.clemson.edu/~dhouse/courses/817/papers/adaptive-h-c16-2.pdf
+* quality-controlled Trapezoidal
+* quality-controlled "euler" (`qcceuler`?)
+* Explicit Gear
 
 We currently only have support for Bulirsch-Stoer (the best, default!), via Colin Smith's "ODEX" library in Javascript and the Apache-Commons implementation on the JVM.
 
-Fleshing this out with the care we used for the [`quadrature`](https://github.com/littleredcomputer/sicmutils/tree/master/src/sicmutils/numerical/quadrature) package would be brilliant.
+Fleshing this out with the care we used for the https://github.com/littleredcomputer/sicmutils/tree/master/src/sicmutils/numerical/quadrature[`quadrature`] package would be brilliant.
