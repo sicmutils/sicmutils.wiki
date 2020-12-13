@@ -1,0 +1,8 @@
+This page hosts a list of projects that would be totally thrilling and possible to host in SICMUtils.
+
+== Reverse-Mode Automatic Differentiation
+
+I'll flesh out more on why you want this, vs the forward-mode we implement. Here are some links to kick off the discussion:
+
+* https://folk.ntnu.no/haugwarb/Programming/Haskell/haskell_automatic_differentiation_II.pdf["Adjoint Codes in Functional Framework"] by Jerzy Karczmarczuk
+* https://www.semanticscholar.org/paper/Functional-differentiation-of-computer-programs-Karczmarczuk/4edfd071cf5012aaa69449c9fe76646955a8d185?p2df[Functional differentiation of computer programs], by Jerzy Karczmarczuk
