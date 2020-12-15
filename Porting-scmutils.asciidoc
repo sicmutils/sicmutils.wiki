@@ -298,6 +298,7 @@ We support _some_ of the possible literal function types; these are type signatu
 
 * study `litfun.scm` and port the full scope of function descriptor language, including lots of helper functions like `Lagrangian`. There are also many examples here that would make great tests. This can live in `sicmutils.abstract.function.cljc`
 * there is also a "typed function" we don't have that would be interesting to study.
+* Forms like `(UP* Real)` should work, with no explicit arity.
 
 == Numerics
 
