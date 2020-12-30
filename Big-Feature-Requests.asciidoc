@@ -45,4 +45,6 @@ libraries. These allow zero-copy data sharing with Python and Clojure. If we can
 
 We have most of the components we need to build this. I don't have references now, but if you're intrigued, get in touch!
 
+- A great reference example of some of the back end computations needed: https://github.com/omriBernstein/qgame
+
 == Physics Engine for popular JS rendering libraries
