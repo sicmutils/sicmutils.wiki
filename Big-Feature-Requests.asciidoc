@@ -14,6 +14,36 @@ I'll flesh out more on why you want this, vs the forward-mode we implement. Here
 * https://speakerdeck.com/paperswelove/sophia-gold-on-an-intellectual-history-of-automatic-differentiation[Slides] from https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Lightning Talk: Sophia Gold on An Intellectual History of Automatic Differentiation] at the https://paperswelove.org/2017/video/sophia-gold-automatic-differentiation/[Papers we Love Meetup] 
 by https://github.com/Sophia-Gold[Sophia Gold]. The meetup page is gold, and has a ton of links on the history of this work.
 
+UPDATE: I've done a decent amount of work on this now, and have a [PR open](https://github.com/sicmutils/sicmutils/pull/226) that gets the process started. I think I get the subtleties that we have to get right to have this work well.
+
+=== Forward Mode vs Reverse Mode
+
+Forward-mode works by creating a `Differential` object, which is actually many "dual numbers" of the form `x + x'*tag` multiplied out, with the rule that `tag*tag==0`. If you read `differential.cljc`, all of the machinery there has to do with augmenting the generic system so that a big computation on a `Differential` pulls the value AND the derivative through at the same time.
+
+The reason you have multiple "tags" here, vs a single dual number, is that you might get a function argument that is ALREADY a dual number! If you were to stuff that into another dual number wrapper, everything would work just fine in the simple case. Problems arise because functions can actually store these dual numbers, and need to swap the tags out for fresh tags sometimes. A lot of this subtlety is covered in `derivative_test.cljc`, but deserves more writing for folks who want to understand this deeply.
+
+I'm not sure that this "flattening" is necessary but it's a key piece of the GJS implementation of forward-mode AD and we replicate it here. And this implementation is really good - the tag-substitution that it makes feel so easy is the key to features like `(D f)` being able to return a function, which you can then use in other nested AD calls and have its perturbations not get "confused". This means that you can't accidentally stomp a tag assigned a wrapping call to `D`. If you did this, you'd have TWO places that tried to extract the "tangent" component for the same tag, and the outer call would get a `0`.
+
+NOW! Why does this make the reverse impl subtle?
+
+* In forward-only-mode, all tags are already flattened out, so it's easy to swap them without recursively descending into the primal and tangent components of a dual number.
+* reverse-mode works by building up a full evaluation tree - but remember, some of its inputs might ALSO be dual numbers. Reverse-mode also has to track tags, and for reasons I haven't FULLY absorbed, the latest-assigned tag needs to live at the top level. I don't think you can swap tags across a forward-reverse boundary (ie, if a `Differential` is nested inside of a `TapeCell`, you can't pull the `Differential` out and stick the `TapeCell` inside of it.
+* The current reverse-mode impl doesn't have any tag substitution machinery! 
+* I know we can share the tag substition, and primal-extraction, machinery between both of these systems, forward and reverse. A really nice implementation would allow them to work totally separately, in case you just wanted to implement one. (All existing impls do all these conditions for `tape?` and `differential?` inside of the `lift-{1,2,n}` functions. No good.)
+* If we DO get tag substitution right we need to test that reverse mode works on fns that return other fns. What would this mean? If forward-mode returned a function, Then instead of directly interpreting the tape, we'd have to return a new function as well that did the tag-swapping trick inside of the tape, and interpreted its result at that point. THAT machinery I think we can re-use.
+* can we reuse `perturbed?`
+
+I can teach anyone interested in this subject about all of these things.
+
+== Extensions to Automatic Differentiation
+
+Once we have reverse-mode working in addition to forward-mode (this will already be REALLY POWERFUL, since we'll have the ability to handle nesting and higher order functions, something no one else has for both reverse and forward mode...) Then we can do more:
+
+- use truncated polynomial algebra, a la JAX, to make versions of `D` that track higher-order derivatives all in one shot.
+- add explicit constructors for Hessian, Gradient, Jacobian, Jacobian-Vector-Product, Vector-Jacobian-Product, Hessian-Vector-Product
+- the [`edge_pushing`](https://www.osti.gov/pages/servlets/purl/1474340) algorithm to generate the hessian in a single forward and backward pass. Supposedly this is "easy", ie, just apply reverse-mode to the `TapeCell` that reverse mode generates... but it feels extremely confusing to me, still!
+- If you want to do a "directional derivative", you are going to actually want to perturb a whole bunch of values at the same time. A `Jet` is a data structure that will let you do this all in a single shot, ie, skip the N evaluations of the main function. BUT it's not clear how this will work with nesting! I know we can do it, but it's another subtle layer.
+
 == Fast Matrix Math via Neanderthal, core.matrix
 
 https://github.com/uncomplicate/neanderthal[Neanderthal] is a ripping-fast matrix library for Clojure. Extending the SICMUtils generic operations to
