@@ -1,4 +1,4 @@
-> This page is out of date. I, @sritchie, understand a lot more about how the original library was built, and how SICMUtils is organized. I'll be updating this, but please feel free to file an issue or get in touch via one of the chats linked in the sidebar if you need information now.
+> This page is slowly evolving! I, @sritchie, understand a lot more about how the original library was built, and how SICMUtils is organized. I'll be updating this, but please feel free to file an issue or get in touch via one of the chats linked in the sidebar if you need information now.
 
 - [A Map of SICM](#sec-1)
   - [Generics](#sec-1-1)
