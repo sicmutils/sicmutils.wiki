@@ -14,3 +14,4 @@
 
 # The SICMUtils Project
 * [[Library Design]]
+* [[Automatic Differentiation]]
