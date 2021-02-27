@@ -16,13 +16,15 @@ This page is an in-progress directory of books, links and articles that have hel
 
 - [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
 
+- [Talk: Programming for the Expression of Ideas](https://www.infoq.com/presentations/Expression-of-Ideas/), by Gerald Sussman. This is a wild talk that goes through examples from SICM and FDG in an attempt to hammer home the idea that code is a more expressive, self-contained vehicle for many of our mathematical ideas than traditional, "impressionistic" mathematical notation.
+
 - a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
 
 ### FDG
 
-- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
+- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf). This is a "sequel" to SICM, and builds up the mathematical toolkit used in general relativity using the same "Code as Communication" approach from SICM.
 
 ## The Full Journey
 
