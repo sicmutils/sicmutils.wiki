@@ -69,7 +69,7 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 
 - [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
 
-- [Calculus On Manifolds](https://amzn.to/2ZTfPy1), by [Michael Spivak](https://en.wikipedia.org/wiki/Michael_Spivak). This is Sussmans' _favorite book_ on Calculus, and the book that introduced the calculus notation that Sussman and Wisdom implemented in SICM.
+- [Calculus On Manifolds](https://amzn.to/2ZTfPy1), by [Michael Spivak](https://en.wikipedia.org/wiki/Michael_Spivak). This is Gerald Sussman's _favorite book_ on Calculus, and the book that introduced the calculus notation that Sussman and Wisdom implemented in SICM.
 
 ### Automatic Differentiation
 
