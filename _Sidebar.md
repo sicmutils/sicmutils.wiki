@@ -4,6 +4,7 @@
 * [#sicmutils on Clojurians Slack](https://clojurians.slack.com/archives/C01ECA9AA74)
 * [File an issue](https://github.com/littleredcomputer/sicmutils/issues)
 * [Cljdoc API Documentation](https://cljdoc.org/d/net.littleredcomputer/sicmutils/CURRENT)
+* [[SICM & FDG Learning Resources]]
 
 # Getting Involved
 * [[How to Contribute]]
