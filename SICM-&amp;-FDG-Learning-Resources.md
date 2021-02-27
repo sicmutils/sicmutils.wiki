@@ -2,7 +2,10 @@ This page is an in-progress directory of books, links and articles that have hel
 
 ## Sussman and Wisdom's SICM, Notation etc
 
-- a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm). These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
+- a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
+
+These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
+
 - [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
 - [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
 
