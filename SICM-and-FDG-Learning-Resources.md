@@ -4,10 +4,10 @@ This page is an in-progress directory of books, links and articles that have hel
 
 - [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
 
-- [Sam's Roam Notes from Chapter 1: Lagrangian Mechanics](https://roamresearch.com/#/app/sritchie/page/3eV9kOrBm). These are a nice summary of what the chapter is aiming at. I recommend reading this for the high level overview before attempting the first chapter.
+  - [Sam's Roam Notes from Chapter 1: Lagrangian Mechanics](https://roamresearch.com/#/app/sritchie/page/3eV9kOrBm). These are a nice summary of what the chapter is aiming at. I recommend reading this for the high level overview before attempting the first chapter.
+  - [Errata for the 2nd edition of SICM](http://groups.csail.mit.edu/mac/users/gjs/6946/errata.pdf). I've found some more, which I'll add to this page as I go.
 
 - The [course website](https://groups.csail.mit.edu/mac/users/gjs/6946/) for MIT's 6.946, ["Classical Mechanics: A Computational Approach"](https://groups.csail.mit.edu/mac/users/gjs/6946/). This is a graduate level course in classical mechanics that uses this textbook. The course page has excellent materials, links to errata, all the goods.
-- [Errata for the 2nd edition of SICM](http://groups.csail.mit.edu/mac/users/gjs/6946/errata.pdf). I've found some more, which I'll add to this page as I go.
 - [MIT OpenCourseware page for the Fall 2008 version of the course](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-620j-classical-mechanics-a-computational-approach-fall-2008/index.htm). This uses the first edition of the textbook. I haven't gone through this page in any detail.
 - [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual) in Clojure. This is a port of the original [refman.txt](https://groups.csail.mit.edu/mac/users/gjs/6946/refman.txt) that Sussman and Wisdom supply to students of [MIT's 6.946 course](http://groups.csail.mit.edu/mac/users/gjs/6946/)
 - [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
