@@ -30,6 +30,16 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 
 - [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf). This is a "sequel" to SICM, and builds up the mathematical toolkit used in general relativity using the same "Code as Communication" approach from SICM.
 
+## SICMUtils Community Talks
+
+- 31 Mar 2017 » [Video: Physics in Clojure](https://www.youtube.com/watch?v=7PoajCqNKpg), by Colin Smith
+
+- 2 Dec 2020 » [Video: Scicloj SICMUtils meetup with Sam Ritchie, Colin Smith and Jordan Miller](https://www.youtube.com/watch?v=GyUSh0AAloA&feature=youtu.be)
+
+- 4 Dec 2020 » [Video: re:Clojure 2020 - Functional Physics & the Preservation of Society](https://www.youtube.com/watch?v=8AxMp0nfN7s), by Sam Ritchie ([slides](https://speakerdeck.com/sritchie/functional-physics-and-the-preservation-of-society))
+
+- 26 Jan 2021 » Video: London Clojurians Meetup: Dynamic Notebooks and Literate Programming](https://www.youtube.com/watch?v=UCEzBNh9ufs&feature=emb_title), by Sam Ritchie ([slides](https://speakerdeck.com/sritchie/dynamic-notebooks-and-literate-programming))
+
 ## The Full Journey
 
 - [Teach Yourself Physics](https://amzn.to/3sxEVie), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
