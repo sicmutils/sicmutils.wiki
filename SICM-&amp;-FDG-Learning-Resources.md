@@ -3,13 +3,18 @@ This page is an in-progress directory of books, links and articles that have hel
 ## Sussman and Wisdom's SICM, Notation etc
 
 - [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
-- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
+- The [course website](https://groups.csail.mit.edu/mac/users/gjs/6946/) for MIT's 6.946, ["Classical Mechanics: A Computational Approach"](https://groups.csail.mit.edu/mac/users/gjs/6946/). This is a graduate level course in classical mechanics that uses this textbook. The course page has excellent materials, links to errata, all the goods.
+- [Errata for the 2nd edition of SICM](http://groups.csail.mit.edu/mac/users/gjs/6946/errata.pdf). I've found some more, which I'll add to this page as I go.
+- [MIT OpenCourseware page for the Fall 2008 version of the course](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-620j-classical-mechanics-a-computational-approach-fall-2008/index.htm). This uses the first edition of the textbook. I haven't gone through this page in any detail.
+- [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual) in Clojure. This is a port of the original [refman.txt](https://groups.csail.mit.edu/mac/users/gjs/6946/refman.txt) that Sussman and Wisdom supply to students of [MIT's 6.946 course](http://groups.csail.mit.edu/mac/users/gjs/6946/)
+- [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
 - a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
 
-- [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual) in Clojure. This is a port of the original [refman.txt](https://groups.csail.mit.edu/mac/users/gjs/6946/refman.txt) that Sussman and Wisdom supply to students of [MIT's 6.946 course](http://groups.csail.mit.edu/mac/users/gjs/6946/)
-- [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
+### FDG
+
+- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
 
 ## The Full Journey
 
