@@ -2,7 +2,11 @@ This page is an in-progress directory of books, links and articles that have hel
 
 ## Sussman and Wisdom's SICM, Notation etc
 
-- [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/). Here's an [open access PDF version of the book](https://library.oapen.org/viewer/web/viewer.html?file=/bitstream/handle/20.500.12657/26048/0103d4acb9fdde999d4c94fbbf711b99a2a7.pdf).
+- [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom.
+
+  - A beautiful [HTML version of the 2nd edition lives here](https://tgvaughan.github.io/sicm/).
+
+  - Here's an [open access PDF version of the 1st edition](https://library.oapen.org/viewer/web/viewer.html?file=/bitstream/handle/20.500.12657/26048/0103d4acb9fdde999d4c94fbbf711b99a2a7.pdf), if you've gotta have a free PDF.
 
   - [Sam's Roam Notes from Chapter 1: Lagrangian Mechanics](https://roamresearch.com/#/app/sritchie/page/3eV9kOrBm). These are a nice summary of what the chapter is aiming at. I recommend reading this for the high level overview before attempting the first chapter.
 
