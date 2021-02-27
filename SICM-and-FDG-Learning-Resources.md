@@ -51,6 +51,8 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 - [The Theoretical Minimum: What You Need to Know to Start Doing Physics](https://amzn.to/3r1wV8N), by [Leonard Susskind](https://en.wikipedia.org/wiki/Leonard_Susskind)
   - [associated lectures from Lenny](https://theoreticalminimum.com/courses/classical-mechanics/2011/fall)
 
+- [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
+
 ## Least Action & more specific texts
 
 - [Optics: The Principle of Least Time](https://www.feynmanlectures.caltech.edu/I_26.html); this is lecture 26 from the Feynman Lectures on Physics.
@@ -66,8 +68,6 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 - [The Essence of Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), from [3blue1brown](https://www.3blue1brown.com)
 
 - 3blue1brown's [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) series
-
-- [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
 
 - [Calculus On Manifolds](https://amzn.to/2ZTfPy1), by [Michael Spivak](https://en.wikipedia.org/wiki/Michael_Spivak). This is Gerald Sussman's _favorite book_ on Calculus, and the book that introduced the calculus notation that Sussman and Wisdom implemented in SICM.
 
