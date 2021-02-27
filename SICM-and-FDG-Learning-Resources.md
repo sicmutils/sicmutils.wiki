@@ -18,6 +18,8 @@ This page is an in-progress directory of books, links and articles that have hel
 
 - [Talk: Programming for the Expression of Ideas](https://www.infoq.com/presentations/Expression-of-Ideas/), by Gerald Sussman. This is a wild talk that goes through examples from SICM and FDG in an attempt to hammer home the idea that code is a more expressive, self-contained vehicle for many of our mathematical ideas than traditional, "impressionistic" mathematical notation.
 
+- [Paper: The Role of Programming in the Formulation of Ideas](https://dspace.mit.edu/handle/1721.1/6707), by Sussman and Wisdom ([direct PDF link here](https://dspace.mit.edu/bitstream/handle/1721.1/6707/AIM-2002-018.pdf?sequence=2&isAllowed=y)) 
+
 - a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
