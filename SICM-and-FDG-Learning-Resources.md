@@ -3,6 +3,9 @@ This page is an in-progress directory of books, links and articles that have hel
 ## Sussman and Wisdom's SICM, Notation etc
 
 - [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
+
+- [Sam's Roam Notes from Chapter 1: Lagrangian Mechanics](https://roamresearch.com/#/app/sritchie/page/3eV9kOrBm). These are a nice summary of what the chapter is aiming at. I recommend reading this for the high level overview before attempting the first chapter.
+
 - The [course website](https://groups.csail.mit.edu/mac/users/gjs/6946/) for MIT's 6.946, ["Classical Mechanics: A Computational Approach"](https://groups.csail.mit.edu/mac/users/gjs/6946/). This is a graduate level course in classical mechanics that uses this textbook. The course page has excellent materials, links to errata, all the goods.
 - [Errata for the 2nd edition of SICM](http://groups.csail.mit.edu/mac/users/gjs/6946/errata.pdf). I've found some more, which I'll add to this page as I go.
 - [MIT OpenCourseware page for the Fall 2008 version of the course](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-620j-classical-mechanics-a-computational-approach-fall-2008/index.htm). This uses the first edition of the textbook. I haven't gone through this page in any detail.
@@ -28,6 +31,7 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 
 ## Least Action & more specific texts
 
+- [Optics: The Principle of Least Time](https://www.feynmanlectures.caltech.edu/I_26.html); this is lecture 26 from the Feynman Lectures on Physics.
 - [Energy: The Subtle Concept](https://amzn.to/3bNSymD), by [Jennifer Coopersmith](https://jennifercoopersmith.com)
 - [The Lazy Universe: An Introduction to the Principle of Least Action](https://amzn.to/3kvL4IF), by [Jennifer Coopersmith](https://jennifercoopersmith.com)
 - [The Variational Principles of Mechanics](https://amzn.to/37RdKqy), by [Cornelius Lanczos](https://en.wikipedia.org/wiki/Cornelius_Lanczos)
