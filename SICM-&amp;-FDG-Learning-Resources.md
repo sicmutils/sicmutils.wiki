@@ -1,5 +1,11 @@
 This page is an in-progress directory of books, links and articles that have helped SICMUtils explorers get comfortable with the concepts in the library. If you have something great, please add it!
 
+## Sussman and Wisdom's SICM, Notation etc
+
+- a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm). These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
+- [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
+- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
+
 ## The Full Journey
 
 - [Teach Yourself Physics](https://amzn.to/3sxEVie), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
@@ -21,3 +27,11 @@ This page is an in-progress directory of books, links and articles that have hel
 - [The Essence of Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), from [3blue1brown](https://www.3blue1brown.com)
 - 3blue1brown's [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) series
 - [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
+
+## History
+
+- [A History of Vector Analysis: The Evolution of the Idea of a Vectorial System](https://amzn.to/2ZSNTtY), by [Michael J Crowe](https://www3.nd.edu/~mcrowe1/)
+
+## Data Visualization
+
+- [Vega Lite: A Grammar of Interactive Graphics](https://www.youtube.com/watch?v=9uaHRWj04D4); a talk from 2017 that goes over the wonderful library we're exploring as a data visualization layer for SICMUtils.
