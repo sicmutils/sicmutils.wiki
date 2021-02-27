@@ -5,13 +5,17 @@ This page is an in-progress directory of books, links and articles that have hel
 - [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
 
   - [Sam's Roam Notes from Chapter 1: Lagrangian Mechanics](https://roamresearch.com/#/app/sritchie/page/3eV9kOrBm). These are a nice summary of what the chapter is aiming at. I recommend reading this for the high level overview before attempting the first chapter.
+
   - [Errata for the 2nd edition of SICM](http://groups.csail.mit.edu/mac/users/gjs/6946/errata.pdf). I've found some more, which I'll add to this page as I go.
 
 - The [course website](https://groups.csail.mit.edu/mac/users/gjs/6946/) for MIT's 6.946, ["Classical Mechanics: A Computational Approach"](https://groups.csail.mit.edu/mac/users/gjs/6946/). This is a graduate level course in classical mechanics that uses this textbook. The course page has excellent materials, links to errata, all the goods.
 
 - [MIT OpenCourseware page for the Fall 2008 version of the course](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-620j-classical-mechanics-a-computational-approach-fall-2008/index.htm). This uses the first edition of the textbook. I haven't gone through this page in any detail.
+
 - [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual) in Clojure. This is a port of the original [refman.txt](https://groups.csail.mit.edu/mac/users/gjs/6946/refman.txt) that Sussman and Wisdom supply to students of [MIT's 6.946 course](http://groups.csail.mit.edu/mac/users/gjs/6946/)
+
 - [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
+
 - a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
@@ -23,6 +27,7 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 ## The Full Journey
 
 - [Teach Yourself Physics](https://amzn.to/3sxEVie), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
+
 - [The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu), by [Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman)
 
 ## Classical Mechanics
@@ -33,23 +38,28 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 ## Least Action & more specific texts
 
 - [Optics: The Principle of Least Time](https://www.feynmanlectures.caltech.edu/I_26.html); this is lecture 26 from the Feynman Lectures on Physics.
+
 - [Energy: The Subtle Concept](https://amzn.to/3bNSymD), by [Jennifer Coopersmith](https://jennifercoopersmith.com)
+
 - [The Lazy Universe: An Introduction to the Principle of Least Action](https://amzn.to/3kvL4IF), by [Jennifer Coopersmith](https://jennifercoopersmith.com)
+
 - [The Variational Principles of Mechanics](https://amzn.to/37RdKqy), by [Cornelius Lanczos](https://en.wikipedia.org/wiki/Cornelius_Lanczos)
 
 ## Calculus
 
 - [The Essence of Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), from [3blue1brown](https://www.3blue1brown.com)
+
 - 3blue1brown's [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) series
+
 - [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
 
 ### Automatic Differentiation
 
-- [Dual Numbers and Automatic Differentiation](https://samritchie.io/dual-numbers-and-automatic-differentiation/), by [Sam Ritchie](https://samritchie.io).
+- [Dual Numbers and Automatic Differentiation](https://samritchie.io/dual-numbers-and-automatic-differentiation/), by [Sam Ritchie](https://samritchie.io). This is a literate version of the [sicmutils.differential](https://github.com/sicmutils/sicmutils/blob/master/src/sicmutils/differential.cljc), which holds the data structure that makes our flavor of forward mode automatic differentiation possible. See that page for an overview of how this technique works.
 
 ## History
 
-- [A History of Vector Analysis: The Evolution of the Idea of a Vectorial System](https://amzn.to/2ZSNTtY), by [Michael J Crowe](https://www3.nd.edu/~mcrowe1/)
+- [A History of Vector Analysis: The Evolution of the Idea of a Vectorial System](https://amzn.to/2ZSNTtY), by [Michael J Crowe](https://www3.nd.edu/~mcrowe1/) This was a fascinating read; dealing with rotations in 3D space was, it turns out, an API design problem that's lasted for centuries now. Vectors won the day, but they probably aren't the final say.
 
 ## Numerical Methods
 
