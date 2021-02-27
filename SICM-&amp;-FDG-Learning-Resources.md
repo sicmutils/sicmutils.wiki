@@ -2,12 +2,14 @@ This page is an in-progress directory of books, links and articles that have hel
 
 ## Sussman and Wisdom's SICM, Notation etc
 
+- [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
+- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
 - a large collection of [worked SICM exercises on Nextjournal](https://nextjournal.com/sicm).
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
 
-- [Structure and Interpretation of Classical Mechanics](https://amzn.to/3b4fMG5), by Sussman and Wisdom. A beautiful [HTML version lives here](https://tgvaughan.github.io/sicm/).
-- [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf).
+- [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual) in Clojure. This is a port of the original [refman.txt](https://groups.csail.mit.edu/mac/users/gjs/6946/refman.txt) that Sussman and Wisdom supply to students of [MIT's 6.946 course](http://groups.csail.mit.edu/mac/users/gjs/6946/)
+- [SICM Functional Notation Videos](https://www.youtube.com/playlist?list=PLHHhj3uwR8rlJRRmUV4ZgrDDbej9hKOJi) by Gerald Sussman. These are a treasure! They go through the content from [Ch 9: Our Notation](https://tgvaughan.github.io/sicm/chapter009.html) in [SICM](https://tgvaughan.github.io/sicm), plus the content in the [SICMUtils Reference Manual](https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/reference-manual).
 
 ## The Full Journey
 
