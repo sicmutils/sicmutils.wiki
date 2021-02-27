@@ -22,6 +22,8 @@ This page is an in-progress directory of books, links and articles that have hel
 
 These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert `try` before `sicm`, like https://nextjournal.com/try/sicm/ch-9-our-notation, and the page will become editable. Play with the library here!
 
+- [Procedural approach to classical mechanics](http://fmnt.info/blog/20180228_sicm/index.html), by [Francesco Montanari](http://fmnt.info). Another great overview of the functional notation that Sussman and Wisdom adopted from Spivak's [Calculus on Manifolds](https://amzn.to/2ZTfPy1), with examples from the Scheme scmutils library.
+
 ### FDG
 
 - [Functional Differential Geometry](https://amzn.to/2ZVHVsl), by Sussman and Wisdom. The [PDF lives here](http://xahlee.info/math/i/functional_geometry_2013_sussman_14322.pdf). This is a "sequel" to SICM, and builds up the mathematical toolkit used in general relativity using the same "Code as Communication" approach from SICM.
@@ -54,6 +56,8 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 - 3blue1brown's [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) series
 
 - [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
+
+- [Calculus On Manifolds](https://amzn.to/2ZTfPy1), by [Michael Spivak](https://en.wikipedia.org/wiki/Michael_Spivak). This is Sussmans' _favorite book_ on Calculus, and the book that introduced the calculus notation that Sussman and Wisdom implemented in SICM.
 
 ### Automatic Differentiation
 
