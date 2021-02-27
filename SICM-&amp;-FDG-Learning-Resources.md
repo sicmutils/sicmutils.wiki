@@ -31,9 +31,17 @@ These each have URLs like https://nextjournal.com/sicm/ch-9-our-notation. Insert
 - 3blue1brown's [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) series
 - [No Nonsense Classical Mechanics](https://amzn.to/3bNRWxl), by [Jakob Schwichtenberg](http://jakobschwichtenberg.com)
 
+### Automatic Differentiation
+
+- [Dual Numbers and Automatic Differentiation](https://samritchie.io/dual-numbers-and-automatic-differentiation/), by [Sam Ritchie](https://samritchie.io).
+
 ## History
 
 - [A History of Vector Analysis: The Evolution of the Idea of a Vectorial System](https://amzn.to/2ZSNTtY), by [Michael J Crowe](https://www3.nd.edu/~mcrowe1/)
+
+## Numerical Methods
+
+- [Abstraction in Numerical Methods](https://dspace.mit.edu/bitstream/handle/1721.1/6060/AIM-997.pdf?sequence=2), by Matthew Halfant and Gerald Sussman. This paper inspired [Sam Ritchie](https://samritchie.io)'s [Functional Numerical Methods](https://samritchie.io/functional-numerical-methods/) post, which is itself a literate export of large chunks of the [sicmutils.numerical](https://github.com/sicmutils/sicmutils/tree/master/src/sicmutils/numerical) package.
 
 ## Data Visualization
 
