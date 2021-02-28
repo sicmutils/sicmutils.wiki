@@ -15,7 +15,7 @@ toc::[]
 
 == Kernel
 
-The [`kernel`](https://github.com/Tipoca/scmutils/tree/master/src/kernel) folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
+The https://github.com/Tipoca/scmutils/tree/master/src/kernel[`kernel`] folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
 
 === Abstract Types
 
