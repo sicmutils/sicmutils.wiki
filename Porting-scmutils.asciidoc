@@ -27,9 +27,6 @@ The https://github.com/Tipoca/scmutils/tree/master/src/kernel[`kernel`] folder c
 There are a few types that we've ported almost completely, but via a breadth-first approach. Everything required to get the SICM textbooks working is here, but there is quite a bit more. The following files need a scan:
 
 * do an accounting of `matrices.scm` and `structs.scm`, see what's missing
-* `modarith.scm`, check for completeness
-* `operator.scm`, check for completeness
-* `structs.scm`, check for tests we may want to steal
 
 === SI Units
 
@@ -70,8 +67,6 @@ This namespace is mostly ported. `numsymb.scm` contains implementations of all g
 
 The following pieces are missing:
 
-* derivative implementation for symbols, investigate
-* improve the `sqrt` implementation, there are a few cases we don't catch right now, compare to numsymb.scm
 * There are multi-arity versions of most of the functions in here. I don't THINK that you can access these via the generic dispatch system; they must come into play in the polynomial simplifier.
 * Implement / evaluate the versions of functions from `numsymb.scm` that perform constructor simplifications.
 
@@ -94,10 +89,6 @@ BUT, lots more operations do get logged into this symbolic environment. This is 
 * `numerical-expression-canonicalizer` would enable some simplifications - this lives in `general/canonicalizer.scm`.
 
 === `numeric.scm`, Numerical Utility Odds and Ends
-
-We have a few constants that live here:
-
-* `:euler`, `:phi`
 
 There are some functions that figure out `ulp`; this is the preferred way of comparing floats for the [same](https://github.com/microsoft/same-ish) library we use for approximate comparison. I don't grok this yet! But here are the functions:
 
