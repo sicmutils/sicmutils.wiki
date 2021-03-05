@@ -5,6 +5,14 @@ This page hosts a list of projects that would be totally thrilling and possible 
 
 toc::[]
 
+== TeXmacs Plugin
+
+[TeXmacs](https://www.texmacs.org/tmweb/home/welcome.en.html) is a lovely plugin for writing scientific documents. With some work, and probably a GraalVM build, we could get a SICMUtils plugin going so that you could interact with the system from inside a TeXmacs document.
+
+== Slack, Twitter, Discord Bot for SICMUtils
+
+This would be so good — the ability to tweet or write simcutils code in one of these chat forums, and have the bot print the result, maybe in TeX form, maybe infix, or maybe evaluating some gnarly integral etc.
+
 == Reverse-Mode Automatic Differentiation
 
 I'll flesh out more on why you want this, vs the forward-mode we implement. Here are some links to kick off the discussion:
