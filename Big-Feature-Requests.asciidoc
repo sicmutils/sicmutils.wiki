@@ -13,6 +13,8 @@ toc::[]
 
 This would be so good — the ability to tweet or write simcutils code in one of these chat forums, and have the bot print the result, maybe in TeX form, maybe infix, or maybe evaluating some gnarly integral etc.
 
+@borkdude gives this example of prior art, where someone posted a Google Cloud function using SCI that clearly has a slack bot backing it: https://gist.github.com/borkdude/591e9f2a7453fd0872823c50b3e60130
+
 == Reverse-Mode Automatic Differentiation
 
 I'll flesh out more on why you want this, vs the forward-mode we implement. Here are some links to kick off the discussion:
