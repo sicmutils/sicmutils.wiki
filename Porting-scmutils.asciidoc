@@ -283,14 +283,6 @@ This lives in `numerics.scm`, I believe:
 (stirling-second-kind 5 3)
 ----
 
-== Literal Function Descriptor Language
-
-We support _some_ of the possible literal function types; these are type signatures like `(-> (UP Real Real) Real)`. But [`litfun.scm`](https://github.com/Tipoca/scmutils/blob/master/src/kernel/litfun.scm) has support for a richer language.
-
-* study `litfun.scm` and port the full scope of function descriptor language, including lots of helper functions like `Lagrangian`. There are also many examples here that would make great tests. This can live in `sicmutils.abstract.function.cljc`
-* there is also a "typed function" we don't have that would be interesting to study.
-* Forms like `(UP* Real)` should work, with no explicit arity.
-
 == Numerics
 
 === ODE Initial Value Solvers
