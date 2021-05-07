@@ -36,9 +36,7 @@ https://github.com/littleredcomputer/sicmutils/issues/181[#181] follows our prog
 
 === Missing Types
 
-* I _think_ that there are a couple of missing forms of polynomials; flat vs canonical form, but I'm not sure.
 * Double-double, ie, quadruple-precision arithmetic implemented in `quad-flo.scm`
-* Quaternion implementation! This lives in `quaternion.scm`
 
 === Known Real?
 
