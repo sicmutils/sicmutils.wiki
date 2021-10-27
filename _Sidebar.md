@@ -1,5 +1,6 @@
 # Getting Help
 * [[Frequently Asked Questions]]
+* [[Interactive Editor Setup]]
 * [#sicmutils on Clojurians Zulip](https://clojurians.zulipchat.com/#narrow/stream/267174-sicmutils)
 * [#sicmutils on Clojurians Slack](https://clojurians.slack.com/archives/C01ECA9AA74)
 * [File an issue](https://github.com/littleredcomputer/sicmutils/issues)
