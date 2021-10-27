@@ -27,11 +27,21 @@ The components of an interactive setup are:
 
 ## VSCode
 
+- Get the project here: https://code.visualstudio.com/
+
+### Problems:
+
+- [ ] Calva uses clj-kondo be default, which gives us all sorts of red underlines. We need to export a project config that gets everything set up correctly for at LEAST the main require macro from env.
+
+## VSCode.dev
+
+We can potentially get a project template going in the browser: https://vscode.dev/
+
 ## Emacs, Spacemacs
 
 ## Nextjournal
 
-Nextjournal has the full SICMUtils library loaded up by default. 
+Nextjournal has the full SICMUtils library loaded up by default. See this perma-page for instructions: https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/basics/how-to-use-sicmutils
 
 ## repl.it
 
@@ -40,5 +50,11 @@ Nextjournal has the full SICMUtils library loaded up by default.
 - [ ] TODO get a template going for SICMUtils so this can be a one-press sort of thing.
 
 NOTE: This does not seem to be set up well to run a REPL and send forms over to it.
+
+## Klipse for Blogging
+
+- https://blog.klipse.tech/clojure/2016/06/07/klipse-plugin-tuto.html
+- This is how to include external libraries: https://github.com/viebel/klipse#clojure-only-1
+- [ ] get a demo site set up on Ghost or Gitbook using embedded sicmutils
 
 
