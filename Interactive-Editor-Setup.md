@@ -59,4 +59,27 @@ NOTE: This does not seem to be set up well to run a REPL and send forms over to 
 - This is how to include external libraries: https://github.com/viebel/klipse#clojure-only-1
 - [ ] get a demo site set up on Ghost or Gitbook using embedded sicmutils
 
+### Issues
+
+If you add this:
+
+```
+<code class="language-klipse" data-external-libs="https://raw.githubusercontent.com/sicmutils/sicmutils/master/src/">
+(ns test.sicm
+   (:require [sicmutils.env :as e]))
+</code>
+</pre>
+```
+
+You'll see
+
+```
+Execution error.
+No such namespace: taoensso.timbre, could not locate taoensso/timbre.cljs, taoensso/timbre.cljc, or JavaScript source providing "taoensso.timbre"
+```
+
+This happened when I tried to import sicmutils into maria. To get it working I had to explicitly exclude those namespaces, as here, from getting loaded, since I did NOT need them in prod: https://github.com/sritchie/maria/pull/1/files#diff-e6192e887bd6bafe16972759084f3bf6a3da1ee32b27160ac57d9f73b9f9f2bbL29
+
+- [ ] Ask on the Klipse issues page: https://github.com/viebel/klipse/issues
+
 
