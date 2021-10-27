@@ -2,6 +2,8 @@ This page contains a draft guide for how to get SICMUtils configured to run inte
 
 Once each of these is complete, I'll migrate it over to https://cljdoc.org/d/sicmutils/sicmutils/CURRENT/doc/basics/how-to-use-sicmutils.
 
+THE MAIN GOAL here is to provide an entrypoint for folks to start playing with the SICM and FDG books, and whatever else I write in the system.
+
 ## Overview
 
 SICMUtils is a Clojure library. We'll go over how to set up:
