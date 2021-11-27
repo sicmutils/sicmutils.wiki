@@ -15,13 +15,7 @@ toc::[]
 
 == Kernel
 
-The https://github.com/Tipoca/scmutils/tree/master/src/kernel[`kernel`] folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left
-
-=== Partially ported types
-
-There are a few types that we've ported almost completely, but via a breadth-first approach. Everything required to get the SICM textbooks working is here, but there is quite a bit more. The following files need a scan:
-
-* do an accounting of `matrices.scm` and `structs.scm`, see what's missing
+The https://github.com/Tipoca/scmutils/tree/master/src/kernel[`kernel`] folder contains most of the core data types, mathematical routines and generic interfaces. We have almost everything! This section lists everything left.
 
 === Known Real?
 
