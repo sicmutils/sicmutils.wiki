@@ -31,10 +31,6 @@ The components of an interactive setup are:
 
 - Get the project here: https://code.visualstudio.com/
 
-### Problems:
-
-- [ ] Calva uses clj-kondo be default, which gives us all sorts of red underlines. We need to export a project config that gets everything set up correctly for at LEAST the main require macro from env.
-
 ## VSCode.dev
 
 We can potentially get a project template going in the browser: https://vscode.dev/
